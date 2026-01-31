@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#c86478"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f4f5"
+textColor = "#333333"
+font = "sans serif"
+
+[ui]
+hideTopBar = true
+hideSidebarNav = true
+
+[browser]
+gatherUsageStats = false
